@@ -1,11 +1,11 @@
-![JGPopDetailView](https://github.com/jgarrick1992/JGPopDetailView/blob/master/JGPopDetailView/JGPopDetailView/Res/JGPopDetailView.jpg)
-[![Build Status](https://travis-ci.org/jgarrick1992/JGPopDetailView.svg?branch=master)](https://travis-ci.org/jgarrick1992/JGPopDetailView)
+![dk](https://github.com/jgarrick1992/dk/blob/master/dk/dk/Res/dk.jpg)
+[![Build Status](https://travis-ci.org/jgarrick1992/dk.svg?branch=master)](https://travis-ci.org/jgarrick1992/dk)
 ![License](https://img.shields.io/cocoapods/l/TWPhotoPicker.svg)
 ![Platform](https://img.shields.io/cocoapods/p/TWPhotoPicker.svg)
 
-`JGPopDetailView` is 
+`dk` is 
 
-## Screenshots
+# dk
 ![popping](https://dl.dropboxusercontent.com/u/19150300/Github/Popping/popping.gif)
 
 
@@ -43,4 +43,4 @@ Ji Fu, [@_schneiderandre](http://twitter.com/_schneiderandre)
 
 ## License
 
-JGPopDetailView is available under the MIT license, see the LICENSE file for more information. 
+dk is available under the MIT license, see the LICENSE file for more information. 
