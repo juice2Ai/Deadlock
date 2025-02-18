@@ -5,7 +5,7 @@
 
 `dk` is 
 
-# dk
+# decentralized
 ![popping](https://dl.dropboxusercontent.com/u/19150300/Github/Popping/popping.gif)
 
 
